@@ -1,0 +1,17 @@
+/* IT-Hilbert Dunkel – Ergänzung zu manifest.json
+ *
+ * Ohne diese Regeln nutzt Thunderbird im Dunkelmodus Schwarz/Grau für die
+ * Nachrichtenliste und die Leiste links. Das Corporate Design sieht Navy vor.
+ */
+
+/* Leiste links (Mail, Adressbuch, Kalender …) in tiefem Navy */
+#spacesToolbar {
+  --spaces-bg-color: #04213b;
+  --sidebar-border: #073259;
+}
+
+/* Nachrichtenliste in tiefem Navy, Text weiß */
+:root[lwtheme][lwt-tree] {
+  --tree-view-bg: #04213b;
+  --tree-view-color: #ffffff;
+}

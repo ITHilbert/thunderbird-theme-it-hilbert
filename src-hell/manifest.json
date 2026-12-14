@@ -1,0 +1,74 @@
+{
+  "manifest_version": 2,
+  "name": "IT-Hilbert",
+  "description": "Thunderbird im Corporate Design der IT-Hilbert GmbH: Navy-Titelleiste, helle Arbeitsfläche, Akzente in Hilbert-Blau.",
+  "version": "1.0.2",
+  "author": "Jörg Hilbert",
+  "homepage_url": "https://www.it-hilbert.com",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "theme-hell@it-hilbert.com",
+      "strict_min_version": "115.0"
+    }
+  },
+  "theme_experiment": {
+    "stylesheet": "experiment.css"
+  },
+  "icons": {
+    "32": "images/bildmarke.png",
+    "64": "images/bildmarke.png"
+  },
+  "theme": {
+    "images": {
+      "theme_frame": "images/punktraster.svg"
+    },
+    "properties": {
+      "additional_backgrounds_alignment": ["right top"],
+      "additional_backgrounds_tiling": ["no-repeat"],
+      "color_scheme": "light",
+      "content_color_scheme": "light"
+    },
+    "colors": {
+      "frame": "#073259",
+      "frame_inactive": "#04213b",
+      "tab_background_text": "#ffffff",
+      "tab_background_separator": "#1075b7",
+      "tab_selected": "#ffffff",
+      "tab_text": "#073259",
+      "tab_line": "#2ba8db",
+      "tab_loading": "#2ba8db",
+
+      "toolbar": "#ffffff",
+      "toolbar_text": "#073259",
+      "toolbar_top_separator": "#073259",
+      "toolbar_bottom_separator": "#dee2e6",
+      "toolbar_vertical_separator": "#dee2e6",
+
+      "toolbar_field": "#f7f7f7",
+      "toolbar_field_text": "#212529",
+      "toolbar_field_border": "#dee2e6",
+      "toolbar_field_focus": "#ffffff",
+      "toolbar_field_text_focus": "#212529",
+      "toolbar_field_border_focus": "#0062a1",
+      "toolbar_field_highlight": "#bbe2f4",
+      "toolbar_field_highlight_text": "#073259",
+
+      "button_background_hover": "#e8f4fc",
+      "button_background_active": "#bbe2f4",
+      "icons": "#0062a1",
+      "icons_attention": "#1075b7",
+
+      "popup": "#ffffff",
+      "popup_text": "#212529",
+      "popup_border": "#dee2e6",
+      "popup_highlight": "#e8f4fc",
+      "popup_highlight_text": "#073259",
+
+      "sidebar": "#e8f4fc",
+      "sidebar_text": "#212529",
+      "sidebar_border": "#bbe2f4",
+      "sidebar_highlight": "#073259",
+      "sidebar_highlight_text": "#ffffff"
+    }
+  }
+}

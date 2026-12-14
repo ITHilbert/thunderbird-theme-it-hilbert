@@ -1,0 +1,55 @@
+/* IT-Hilbert (hell) – Ergänzung zu manifest.json
+ *
+ * Thunderbird schaltet bei einer dunklen Titelleiste den gesamten Inhalt
+ * auf das dunkle Farbschema (global-shared.css: [lwtheme-brighttext] body).
+ * Das Corporate Design will aber Navy nur für Navigation, Inhalt hell.
+ */
+
+/* Inhalt (Ordner, Nachrichtenliste, Nachricht, Dialoge) bleibt hell */
+:root[lwtheme][lwtheme-brighttext] body {
+  color-scheme: light;
+}
+
+/* Navy-Bereiche des Hauptfensters bleiben im dunklen Schema */
+:root[lwtheme][lwtheme-brighttext] :is(#navigation-toolbox, #tabs-toolbar, #spacesToolbar) {
+  color-scheme: dark;
+}
+
+/* Leiste links (Mail, Adressbuch, Kalender …) in Navy */
+#spacesToolbar {
+  --spaces-bg-color: #073259;
+  --sidebar-border: #073259;
+}
+
+/* Helle Flächen mit dunkler Schrift.
+ * Thunderbird nutzt hier sonst die Schriftfarbe der Titelleiste (weiß):
+ * Nachrichtenkopf, Anhangleiste, Schnellfilter, Verfassen-Fenster,
+ * Kontakte-Seitenleiste, Aktivitäten. */
+:root[lwtheme][lwt-tree] :is(
+  #singleMessage,
+  #attachmentView,
+  #quick-filter-bar,
+  #MsgHeadersToolbar,
+  #FormatToolbox,
+  #contactsSidebar .sidebar-header,
+  #msgSubject,
+  .address-container
+) {
+  color: #212529;
+}
+
+:root[lwtheme][lwt-tree]:is(#abContactsPanel, #activityManager) {
+  color: #212529;
+}
+
+/* Anhangleiste: Eisblau statt halbtransparentem Grau */
+:root[lwtheme][lwt-tree] #attachmentBar {
+  background-color: #e8f4fc;
+  color: #212529;
+}
+
+/* Nachrichtenliste weiß, Text dunkel */
+:root[lwtheme][lwt-tree] {
+  --tree-view-bg: #ffffff;
+  --tree-view-color: #212529;
+}
